@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "Wallet8:Wallet - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Wallet8-dev/wallet8-wallet/edit/main/PRODUCT.md
 ---
-
 # Wallet8:Wallet - the reference wallet app
 
 The reference Flutter web wallet: the five certification surfaces plus
@@ -36,3 +40,4 @@ conformance step exercises it.
 ## Full documentation
 
 - [Reference](/docs/reference/wallet/) - the harvested repository docs.
+

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
+title: "Wallet8:Holder - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Wallet8-dev/wallet8-holder/edit/main/PRODUCT.md
 ---
-
 # Wallet8:Holder - the holder backend
 
 The holder backend owns the wallet's persisted state: the encrypted
@@ -60,10 +64,3 @@ wallet8 vertical database: `holder.credentials`, `holder.device_keys`,
 `holder.presentations`. Credential material is stored as an AES-256-GCM
 envelope; the key derives from the service's own secret.
 
-## Full documentation
-
-The complete detail lives in this product's sub-pages and the harvested
-reference:
-
-- [Architecture (DDD)](/docs/reference/holder/design) - the full design.
-- [Reference](/docs/reference/holder/) - the harvested repository docs.
