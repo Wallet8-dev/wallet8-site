@@ -1,6 +1,5 @@
 # Wallet8:Site - wallet8.dev
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Website](https://img.shields.io/badge/website-wallet8.dev-1a73e8.svg)](https://wallet8.dev/)
 
 > The Wallet8 public website at [wallet8.dev](https://wallet8.dev): the
