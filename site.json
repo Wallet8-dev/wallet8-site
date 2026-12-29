@@ -101,5 +101,13 @@
       "label": "The issuer and verifier roles live in Sentin8:Auth",
       "url": "https://sentin8.dev/docs/services/auth/"
     }
-  ]
+  ],
+  "ogCard": {
+    "motif": "credential",
+    "descriptor": [
+      "Scan an issuer's offer, hold the credential",
+      "sealed, present only the claims asked."
+    ],
+    "footer": "Digital wallet  ·  Credentials  ·  Selective disclosure"
+  }
 }
