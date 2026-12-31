@@ -66,8 +66,10 @@ harvester picks up the repo trio automatically.
 ## 6. Deployment
 
 Push to `main` -> `ci.yml` calls `Sentin8/sentin8-ci site.yml@ci-v3` ->
-harvest -> build -> GitHub Pages. Weekly scheduled rebuild refreshes
-harvested content. Custom domain via `static/CNAME` (operator DNS step).
+harvest -> build -> deploy to GitHub Pages. A pull request builds without
+deploying; the weekly schedule re-harvests harvested content; workflow_dispatch
+rebuilds on demand. The site carries no release lane - the push lane is the
+publish path. Custom domain via `static/CNAME` (operator DNS step).
 
 ---
 
